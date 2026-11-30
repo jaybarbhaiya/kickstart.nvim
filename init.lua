@@ -135,7 +135,6 @@ do
   require 'custom.plugins.github-actions'
   require 'custom.plugins.catppuccin'
   require 'custom.plugins.vim-pack-commands'
-  require 'custom.plugins.render-markdown'
 end
 
 -- The line beneath this is called `modeline`. See `:help modeline`
